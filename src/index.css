@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  /* Customização do React Datepicker para o Tema Dark/Indigo */
+  .react-datepicker {
+    background-color: #18181b !important; /* zinc-900 */
+    border: 1px solid #27272a !important; /* zinc-800 */
+    border-radius: 1.5rem !important;
+    font-family: inherit !important;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5) !important;
+    padding: 0.5rem;
+  }
+
+  .react-datepicker__header {
+    background-color: #18181b !important;
+    border-bottom: 1px solid #27272a !important;
+    padding-top: 1rem !important;
+  }
+
+  .react-datepicker__current-month {
+    color: #ffffff !important;
+    font-weight: 800 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .react-datepicker__day-name {
+    color: #71717a !important;
+  }
+
+  .react-datepicker__day {
+    color: #e4e4e7 !important;
+    border-radius: 0.75rem !important;
+    width: 2.5rem !important;
+    line-height: 2.5rem !important;
+  }
+
+  .react-datepicker__day:hover {
+    background-color: #27272a !important;
+    color: #ffffff !important;
+  }
+
+  .react-datepicker__day--selected {
+    background-color: #4f46e5 !important; /* Indigo-600 */
+    color: white !important;
+  }
+
+  .react-datepicker__day--keyboard-selected {
+    background-color: transparent !important;
+    border: 2px solid #4f46e5 !important;
+  }
+
+  .react-datepicker__navigation-icon::before {
+    border-color: #71717a !important;
+  }
+}
